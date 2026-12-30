@@ -6,9 +6,6 @@ QueryMind AI is a Python-based project that lets users ask questions about a dat
 
 > Example: Instead of writing SQL manually, a user can ask: “How many customers signed up last month?” If a question is unclear, the system can ask for clarification rather than silently choosing an interpretation.
 
-## Project status
-
-This repository is a customized student project based on an existing open-source Text-to-SQL implementation. The current codebase includes a FastAPI backend and command-line interface. A dedicated web dashboard is a planned extension and is not included in this initial version.
 
 ## Main capabilities in the current codebase
 
